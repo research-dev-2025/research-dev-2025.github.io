@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bgFace" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="gridFace" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgFace)"/>
+  <rect width="1280" height="720" fill="url(#gridFace)"/>
+
+  <rect x="44" y="38" width="1192" height="644" rx="18" fill="#0C1322" stroke="#1E293B" stroke-width="2"/>
+  <rect x="44" y="38" width="1192" height="52" rx="18" fill="#111A2E"/>
+  <line x1="44" y1="90" x2="1236" y2="90" stroke="#1E293B" stroke-width="2"/>
+
+  <circle cx="76" cy="64" r="6" fill="#EF4444"/>
+  <circle cx="96" cy="64" r="6" fill="#F59E0B"/>
+  <circle cx="116" cy="64" r="6" fill="#10B981"/>
+  <text x="144" y="69" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">OFFICE ACCESS CONTROL // REAL-TIME FACE RECOGNITION &amp; ANTI-SPOOFING</text>
+  <rect x="972" y="50" width="240" height="28" rx="14" fill="#064E3B" stroke="#10B981"/>
+  <text x="990" y="68" fill="#A7F3D0" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ONNX RUNTIME • MULTI-RTSP</text>
+
+  <!-- Left Panel: Multi-RTSP Camera Stream & Liveness Detection -->
+  <rect x="76" y="118" width="584" height="534" rx="14" fill="#090D16" stroke="#1E293B"/>
+  <text x="102" y="150" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">● LOBBY-GATE RTSP STREAM (OPENCV + INSIGHTFACE / ARCFACE)</text>
+
+  <!-- Camera Viewport -->
+  <rect x="102" y="172" width="532" height="332" rx="10" fill="#111A2E" stroke="#334155"/>
+  <line x1="102" y1="338" x2="634" y2="338" stroke="#1E293B" stroke-dasharray="6 6"/>
+  <line x1="368" y1="172" x2="368" y2="504" stroke="#1E293B" stroke-dasharray="6 6"/>
+
+  <!-- Verified Face Box (Liveness Passed) -->
+  <rect x="136" y="218" width="194" height="214" rx="6" fill="#10B981" fill-opacity="0.1" stroke="#10B981" stroke-width="2.5"/>
+  <rect x="136" y="194" width="214" height="24" rx="3" fill="#10B981"/>
+  <text x="144" y="210" fill="#022C22" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="800">EMP_0412 • LIVE 0.992</text>
+  <!-- 5-point Face Alignment Landmarks -->
+  <circle cx="204" cy="296" r="4" fill="#34D399"/>
+  <circle cx="262" cy="296" r="4" fill="#34D399"/>
+  <circle cx="233" cy="332" r="4" fill="#34D399"/>
+  <circle cx="208" cy="372" r="4" fill="#34D399"/>
+  <circle cx="258" cy="372" r="4" fill="#34D399"/>
+  <path d="M 204 296 L 262 296 L 233 332 Z" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="148" y="454" fill="#A7F3D0" font-family="JetBrains Mono, monospace" font-size="10">ALIGNED 512-D EMBEDDING → MATCH</text>
+
+  <!-- Spoof Alert Box (Blocked) -->
+  <rect x="394" y="250" width="204" height="172" rx="6" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="394" y="226" width="204" height="24" rx="3" fill="#F59E0B"/>
+  <text x="402" y="242" fill="#451A03" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="800">SPOOF_BLOCKED • REJECT</text>
+  <text x="412" y="330" fill="#FDE68A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Liveness Check Failed</text>
+  <text x="412" y="352" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10">Photo / Screen Replay Detected</text>
+
+  <!-- Bottom Card Left -->
+  <rect x="102" y="524" width="532" height="102" rx="10" fill="#10192B" stroke="#1E293B"/>
+  <text x="124" y="556" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">Low-Latency Computer Vision &amp; Anti-Spoofing Pipeline</text>
+  <text x="124" y="584" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">Python + OpenCV frame capture, face alignment &amp; liveness</text>
+  <text x="124" y="606" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">detection accelerated via ONNX Runtime across RTSP feeds.</text>
+
+  <!-- Right Panel: Vector Matching, Backend API & Access Control -->
+  <rect x="684" y="118" width="520" height="534" rx="14" fill="#10192B" stroke="#1E293B"/>
+  <text x="710" y="150" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">VECTOR MATCHING &amp; DOOR-LOCK / HR INTEGRATION</text>
+
+  <!-- Stage 1 -->
+  <rect x="710" y="176" width="468" height="92" rx="10" fill="#090D16" stroke="#334155"/>
+  <text x="732" y="204" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">01 // FASTAPI + REDIS CACHE</text>
+  <text x="732" y="230" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">Async Embedding Ingestion &amp; Event Debouncing</text>
+  <text x="732" y="252" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10.5">Deduplicates check-in/out frames • Rate-limits gate triggers</text>
+
+  <!-- Arrow -->
+  <line x1="944" y1="268" x2="944" y2="292" stroke="#10B981" stroke-width="2"/>
+  <polygon points="938,288 950,288 944,296" fill="#10B981"/>
+
+  <!-- Stage 2 -->
+  <rect x="710" y="298" width="468" height="92" rx="10" fill="#090D16" stroke="#334155"/>
+  <text x="732" y="326" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">02 // POSTGRESQL (PGVECTOR)</text>
+  <text x="732" y="352" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">512-D Cosine Similarity Search &amp; Attendance Logs</text>
+  <text x="732" y="374" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10.5">Sub-50ms vector match • Check-in/check-out timestamp ledger</text>
+
+  <!-- Arrow -->
+  <line x1="944" y1="390" x2="944" y2="414" stroke="#10B981" stroke-width="2"/>
+  <polygon points="938,410 950,410 944,418" fill="#10B981"/>
+
+  <!-- Stage 3 -->
+  <rect x="710" y="420" width="468" height="92" rx="10" fill="#090D16" stroke="#334155"/>
+  <text x="732" y="448" fill="#FBBF24" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">03 // ACCESS CONTROL &amp; HR WEBHOOKS</text>
+  <text x="732" y="474" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">Automated Door-Lock Relay &amp; HR Attendance Sync</text>
+  <text x="732" y="496" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="10.5">Triggers office turnstile/door lock • Syncs daily timesheets</text>
+
+  <!-- Footer Impact Box -->
+  <rect x="710" y="532" width="468" height="94" rx="10" fill="#090D16" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="732" y="560" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CONTAINERIZED PRODUCTION DEPLOYMENT (2020 – 2022)</text>
+  <text x="732" y="586" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Fully Dockerized Python CV + FastAPI + Redis + pgvector stack</text>
+  <text x="732" y="608" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="13">delivering contactless, spoof-resistant employee attendance.</text>
+</svg>
